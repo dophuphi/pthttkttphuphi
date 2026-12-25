@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-24T00:00:00.000Z" version="24.7.0" type="device">
+  <diagram id="hinh_1_1_thanh_phan_httt" name="hinh_1_1_thanh_phan_httt">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="660" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="v_2" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E2E8F0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1204" height="644" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_3" value="MÔ HÌNH 5 THÀNH PHẦN CỦA HỆ THỐNG THÔNG TIN – ÁP DỤNG TẠI FITCORE GYM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16.5;fontStyle=1;fontColor=#1E3A5F;" vertex="1" parent="1">
+          <mxGeometry x="24" y="14" width="1172" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_4" value="Sự phối hợp giữa công nghệ, dữ liệu, quy trình và con người để biến dữ liệu thô thành thông tin hỗ trợ quyết định" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#64748B;" vertex="1" parent="1">
+          <mxGeometry x="24" y="42" width="1172" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_5" value="" style="rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.4;dashed=1;dashPattern=6 5;" vertex="1" parent="1">
+          <mxGeometry x="248" y="76" width="724" height="514" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_6" value="&lt;i&gt;Phạm vi Hệ thống thông tin FitCore Gym &amp;amp; Fitness&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#64748B;" vertex="1" parent="1">
+          <mxGeometry x="266" y="82" width="420" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_7" value="&lt;div style='font-family:Segoe UI;padding:8px 10px;'&gt;&lt;div style='font-size:11px;font-weight:700;color:#0284C7;letter-spacing:0.3px;'&gt;ĐẦU VÀO (INPUT)&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#1E3A5F;margin:4px 0 6px 0;'&gt;Dữ liệu thô&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;text-align:left;line-height:1.45;'&gt;• Hồ sơ hội viên mới&lt;br&gt;• Gói tập &amp;amp; hóa đơn&lt;br&gt;• Lượt quét mã QR&lt;br&gt;• Lịch lớp &amp;amp; đăng ký&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="34" y="244" width="182" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_8" value="&lt;div style='font-family:Segoe UI;padding:8px 10px;'&gt;&lt;div style='font-size:11px;font-weight:700;color:#1E3A5F;letter-spacing:0.3px;'&gt;ĐẦU RA (OUTPUT)&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#1E3A5F;margin:4px 0 6px 0;'&gt;Thông tin hữu ích&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;text-align:left;line-height:1.45;'&gt;• Trạng thái check-in&lt;br&gt;• Danh sách hàng chờ&lt;br&gt;• Báo cáo doanh thu&lt;br&gt;• Bảng hoa hồng HLV&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#EBF3FA;strokeColor=#1E3A5F;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="1004" y="244" width="182" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_9" value="&lt;div style='font-family:Segoe UI;line-height:1.35;'&gt;&lt;div style='font-size:11px;color:#BFDBFE;font-weight:600;'&gt;XỬ LÝ TRUNG TÂM&lt;/div&gt;&lt;div style='font-size:15px;font-weight:700;color:#FFFFFF;margin:3px 0;'&gt;HTTT FitCore Gym&lt;/div&gt;&lt;div style='font-size:11px;color:#E2E8F0;'&gt;Lưu trữ • Tính toán • Điều phối&lt;br&gt;và cung cấp báo cáo&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#1E3A5F;strokeColor=#1E3A5F;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="502" y="276" width="216" height="114" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_10" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:6px 10px;'&gt;&lt;div style='margin-bottom:5px;'&gt;&lt;span style='background:#EBF3FA;color:#1E3A5F;border:1px solid #1E3A5F;border-radius:8px;padding:1px 7px;font-size:10.5px;font-weight:700;'&gt;Thành phần 1&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Phần cứng (Hardware)&lt;/div&gt;&lt;div style='font-size:11.2px;color:#475569;line-height:1.38;'&gt;&lt;div style='margin:3px 0;'&gt;• Máy tính quầy lễ tân&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Đầu đọc mã QR / thẻ&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Máy in phiếu &amp;amp; máy chủ&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.6;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="272" y="114" width="218" height="134" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_11" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:6px 10px;'&gt;&lt;div style='margin-bottom:5px;'&gt;&lt;span style='background:#E0F2FE;color:#0369A1;border:1px solid #0284C7;border-radius:8px;padding:1px 7px;font-size:10.5px;font-weight:700;'&gt;Thành phần 2&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Phần mềm (Software)&lt;/div&gt;&lt;div style='font-size:11.2px;color:#475569;line-height:1.38;'&gt;&lt;div style='margin:3px 0;'&gt;• Web App quản lý FitCore&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Ứng dụng / cổng hội viên&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Hệ quản trị CSDL SQL&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=1.6;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="501" y="114" width="218" height="134" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_12" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:6px 10px;'&gt;&lt;div style='margin-bottom:5px;'&gt;&lt;span style='background:#FEF3C7;color:#92400E;border:1px solid #D97706;border-radius:8px;padding:1px 7px;font-size:10.5px;font-weight:700;'&gt;Thành phần 3&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Dữ liệu (Data)&lt;/div&gt;&lt;div style='font-size:11.2px;color:#475569;line-height:1.38;'&gt;&lt;div style='margin:3px 0;'&gt;• 16 bảng nghiệp vụ (3NF)&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Bảng cấu hình THAM_SO&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Nhật ký điểm danh &amp;amp; vi phạm&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.6;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="730" y="114" width="218" height="134" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_13" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:6px 10px;'&gt;&lt;div style='margin-bottom:5px;'&gt;&lt;span style='background:#FEE2E2;color:#991B1B;border:1px solid #DC2626;border-radius:8px;padding:1px 7px;font-size:10.5px;font-weight:700;'&gt;Thành phần 4&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Quy trình (Procedures)&lt;/div&gt;&lt;div style='font-size:11.2px;color:#475569;line-height:1.38;'&gt;&lt;div style='margin:3px 0;'&gt;• 6 quy trình vận hành phòng tập&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• 8 quy tắc nghiệp vụ (BR-01..08)&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Kiểm soát bảo lưu, trừ buổi, đôn lớp&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=1.6;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="348" y="422" width="246" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_14" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:6px 10px;'&gt;&lt;div style='margin-bottom:5px;'&gt;&lt;span style='background:#F1F5F9;color:#1E293B;border:1px solid #475569;border-radius:8px;padding:1px 7px;font-size:10.5px;font-weight:700;'&gt;Thành phần 5&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Con người (People)&lt;/div&gt;&lt;div style='font-size:11.2px;color:#475569;line-height:1.38;'&gt;&lt;div style='margin:3px 0;'&gt;• Chủ phòng / Quản lý &amp;amp; Lễ tân&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Huấn luyện viên &amp;amp; Hội viên&lt;/div&gt;&lt;div style='margin:3px 0;'&gt;• Đội ngũ kỹ thuật vận hành&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="626" y="422" width="246" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=2.2;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=10.5;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_7" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E3A5F;strokeWidth=2.2;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=10.5;fontStyle=1;fontColor=#1E3A5F;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_9" target="v_8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_17" value="" style="html=1;strokeColor=#1E3A5F;strokeWidth=1.5;endArrow=open;startArrow=open;startSize=6;endSize=6;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_10" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_18" value="" style="html=1;strokeColor=#0284C7;strokeWidth=1.5;endArrow=open;startArrow=open;startSize=6;endSize=6;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_11" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_19" value="" style="html=1;strokeColor=#D97706;strokeWidth=1.5;endArrow=open;startArrow=open;startSize=6;endSize=6;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_12" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_20" value="" style="html=1;strokeColor=#DC2626;strokeWidth=1.5;endArrow=open;startArrow=open;startSize=6;endSize=6;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.28;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_13" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_21" value="" style="html=1;strokeColor=#475569;strokeWidth=1.5;endArrow=open;startArrow=open;startSize=6;endSize=6;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.72;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_14" target="v_9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_22" value="Phản hồi cải tiến chất lượng dịch vụ &amp;amp; điều chỉnh tham số vận hành" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=1.4;dashed=1;dashPattern=6 5;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=11;fontColor=#475569;labelBackgroundColor=#FFFFFF;labelPadding=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_8" target="v_7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1095" y="616"/>
+              <mxPoint x="125" y="616"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
