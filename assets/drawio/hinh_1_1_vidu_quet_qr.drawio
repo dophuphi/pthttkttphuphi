@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-24T00:00:00.000Z" version="24.7.0" type="device">
+  <diagram id="hinh_1_1_vidu_quet_qr" name="hinh_1_1_vidu_quet_qr">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="548" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="v_2" value="" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E2E8F0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1224" height="532" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_3" value="MINH HỌA VÍ DỤ CHUỖI VẬN HÀNH HỆ THỐNG THÔNG TIN TẠI QUẦY LỄ TÂN PHÒNG GYM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#1E3A5F;" vertex="1" parent="1">
+          <mxGeometry x="24" y="14" width="1192" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_4" value="Chuỗi khép kín: Tiếp nhận quét mã QR → Kiểm tra trạng thái gói tập → Tự động trừ 1 buổi PT → Phản hồi tức thời" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#64748B;" vertex="1" parent="1">
+          <mxGeometry x="24" y="42" width="1192" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_5" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#E0F2FE;color:#0369A1;border:1px solid #0284C7;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;1. TIẾP NHẬN (INPUT)&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Lễ tân quét mã QR&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#0369A1;margin-bottom:4px;'&gt;Thu thập dữ liệu đầu vào tại quầy&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Hội viên trình mã QR định danh cá nhân&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Đầu đọc gửi mã hội viên vào phần mềm&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Kiểm tra chặn quét trùng liên tiếp (2 phút)&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#0284C7;strokeWidth=1.8;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="34" y="170" width="226" height="206" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_6" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#EBF3FA;color:#1E3A5F;border:1px solid #1E3A5F;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;2. KIỂM TRA (PROCESS)&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Đối chiếu gói tập trong CSDL&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#1E3A5F;margin-bottom:4px;'&gt;Truy vấn HOI_VIEN &amp;amp; DANG_KY_GOI&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Xác thực trạng thái: &lt;b&gt;Còn hạn&lt;/b&gt;, &lt;b&gt;Bảo lưu&lt;/b&gt; hay &lt;b&gt;Hết hạn&lt;/b&gt;&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Nhận diện loại gói: theo thời hạn hay gói PT theo buổi&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Đối chiếu số buổi còn lại &amp;amp; ngày kết thúc&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;strokeWidth=1.8;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="316" y="170" width="248" height="206" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_7" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#E0F2FE;color:#0369A1;border:1px solid #0284C7;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;3A. CẬP NHẬT DỮ LIỆU&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Tự động trừ buổi &amp;amp; Lưu giờ vào&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#0369A1;margin-bottom:4px;'&gt;[Nhánh hợp lệ: Gói đang hoạt động &amp;amp; còn hạn]&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Nếu là &lt;b&gt;gói PT / theo buổi&lt;/b&gt;: tự động &lt;b&gt;trừ 1 buổi&lt;/b&gt;&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Nếu là gói thời hạn: giữ nguyên hạn ngày&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Ghi nhận lượt check-in vào bảng DIEM_DANH&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=1.8;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="636" y="86" width="248" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_8" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#EBF3FA;color:#1E3A5F;border:1px solid #1E3A5F;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;4A. PHẢN HỒI HỢP LỆ&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Xác nhận Check-in thành công&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#1E3A5F;margin-bottom:4px;'&gt;Thông tin đầu ra hỗ trợ Lễ tân &amp;amp; Hội viên&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Màn hình báo hợp lệ, mở lượt vào phòng tập&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Hiển thị rõ tên gói &amp;amp; &lt;b&gt;số buổi PT còn lại&lt;/b&gt;&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Nhắc nhẹ nếu gói sắp chạm mốc hết hạn&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#1E3A5F;strokeWidth=2.0;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="938" y="86" width="268" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_9" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#FEF3C7;color:#92400E;border:1px solid #D97706;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;3B. KIỂM SOÁT RÀNG BUỘC&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Chặn trừ buổi &amp;amp; Giữ nguyên gói&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#92400E;margin-bottom:4px;'&gt;[Nhánh ngoại lệ: Đang bảo lưu / Đã hết hạn]&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Không trừ buổi tập, không tạo lượt vào hợp lệ&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Ghi nhận đúng lý do: quá ngày, hết 0 buổi hoặc đang trong kỳ bảo lưu&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1.8;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="636" y="290" width="248" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_10" value="&lt;div style='font-family:Segoe UI;text-align:left;padding:8px 12px;'&gt;&lt;div style='margin-bottom:6px;'&gt;&lt;span style='background:#FEE2E2;color:#991B1B;border:1px solid #DC2626;border-radius:8px;padding:2px 8px;font-size:10.2px;font-weight:700;'&gt;4B. CẢNH BÁO ĐỎ (ALERT)&lt;/span&gt;&lt;/div&gt;&lt;div style='font-size:13.2px;font-weight:700;color:#0F172A;margin-bottom:4px;'&gt;Hiển thị cảnh báo đỏ hết hạn&lt;/div&gt;&lt;div style='font-size:10.3px;font-weight:700;color:#991B1B;margin-bottom:4px;'&gt;Ngăn vào nhầm &amp;amp; gợi ý xử lý tại quầy&lt;/div&gt;&lt;div style='font-size:11px;color:#475569;line-height:1.4;'&gt;&lt;div style='margin:3.5px 0;'&gt;• Báo đỏ nổi bật: &lt;b&gt;“Gói tập đã hết hạn”&lt;/b&gt; hoặc &lt;b&gt;“Gói đang bảo lưu”&lt;/b&gt;&lt;/div&gt;&lt;div style='margin:3.5px 0;'&gt;• Hỗ trợ lễ tân tư vấn &lt;b&gt;gia hạn gói&lt;/b&gt; hoặc mở lại bảo lưu ngay&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFBFB;strokeColor=#DC2626;strokeWidth=2.0;verticalAlign=middle;align=left;" vertex="1" parent="1">
+          <mxGeometry x="938" y="290" width="268" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=2.2;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=10.5;fontStyle=1;fontColor=#0284C7;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_5" target="v_6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0284C7;strokeWidth=2.1;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_6" target="v_7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="598" y="232"/>
+              <mxPoint x="598" y="171"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#DC2626;strokeWidth=2.1;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_6" target="v_9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="598" y="314"/>
+              <mxPoint x="598" y="375"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E3A5F;strokeWidth=2.1;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=10.5;fontStyle=1;fontColor=#1E3A5F;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_7" target="v_8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2.1;endArrow=block;endFill=1;endSize=7;fontFamily=Segoe UI;fontSize=10.5;fontStyle=1;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v_9" target="v_10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="v_16" value="&lt;b style='color:#FFFFFF;font-size:12px;'&gt;Bản chất Hệ thống thông tin đang vận hành:&lt;/b&gt;&lt;span style='color:#E2E8F0;font-size:11.5px;'&gt; &amp;nbsp; 1. Tiếp nhận mã QR &amp;nbsp;→&amp;nbsp; 2. Kiểm tra điều kiện gói tập &amp;nbsp;→&amp;nbsp; 3. Cập nhật trừ buổi tự động &amp;nbsp;→&amp;nbsp; 4. Phản hồi hợp lệ hoặc Cảnh báo đỏ tức thời&lt;/span&gt;" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#1E3A5F;strokeColor=#1E3A5F;align=center;verticalAlign=middle;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="34" y="486" width="1172" height="42" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
